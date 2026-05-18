@@ -3,12 +3,14 @@ import { Routes, Route, useLocation } from "react-router-dom";
 
 import Footer from "./components/Footer";
 import HamburgerMenu from "./components/HamburgerMenu";
+import ProjectDetail from "./components/ProjectDetail";
 
 import Home from "./pages/Home";
 import Projects from "./pages/Projects";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
-import ProjectDetail from "./components/ProjectDetail";
+import Error404 from "./pages/Error404";
+
 
 function App() {
   const location = useLocation();
@@ -43,6 +45,7 @@ function App() {
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/projects/:projectId" element={<ProjectDetail />} />
+            <Route path="*" element={<Error404 />} />
           </Routes>
         </div>
 

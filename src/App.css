@@ -520,6 +520,49 @@ body.home-no-scroll {
   transform: scale(1.15);
 }
 
+/* ---------- ERROR 404 PAGE ---------- */
+
+.error404-container {
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.error404-title {
+  font-family: 'GlamourAbsolute', sans-serif;
+  font-size: 60px;
+  color: rgba(17, 12, 255);
+  margin-bottom: 20px;
+}
+
+.error404-text {
+  font-size: 20px;
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+  line-height: 1.6;
+}
+
+.error404-link {
+  color: rgba(17, 12, 255);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.error404-link:hover {
+  text-decoration: underline;
+}
+
+.error404-gif-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.error404-gif {
+  width: 350px;
+  max-width: 90%;
+  border-radius: 10px;
+}
+
 /* ---------- FOOTER ---------- */
 
 .footer {
